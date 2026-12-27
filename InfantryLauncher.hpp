@@ -210,7 +210,7 @@ class InfantryLauncher
    *              Configuration parameters.
    */
   InfantryLauncher(
-      RMMotor& motor_fric_0, RMMotor& motor_fric_1, RMMotor& motor_trig, CMD& cmd,
+      Motor& motor_fric_0, Motor& motor_fric_1, RMMotor& motor_trig, CMD& cmd,
       Referee* referee,
       const Param& param = {.task_stack_depth = 4096,
                             .pid_param_trig_angle = {.k = 1.0f,
@@ -590,8 +590,8 @@ class InfantryLauncher
   static constexpr uint32_t UI_TEXT_READD_DIV = 10;
   static constexpr uint32_t UI_FIGURE_READD_DIV = 60;
 
-  RMMotor* motor_fric_0_;
-  RMMotor* motor_fric_1_;
+  Motor* motor_fric_0_;
+  Motor* motor_fric_1_;
   RMMotor* motor_trig_;
   float last_trig_angle_ = 0.0f;
   Motor::Feedback param_fric_0_{};
