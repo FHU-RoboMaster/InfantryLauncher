@@ -6,9 +6,9 @@ module_description: 步兵发射机构模块：控制两个摩擦轮和一个拨
 depends:
 - id: QDU-Robomaster/CMD
   ref: same-or-dev
-- id: QDU-Robomaster/RMMotor
+- id: FHU-RoboMaster/RMMotor
   ref: same-or-dev
-- id: QDU-Robomaster/Motor
+- id: FHU-RoboMaster/Motor
   ref: same-or-dev
 - id: QDU-Robomaster/Referee
   ref: same-or-dev

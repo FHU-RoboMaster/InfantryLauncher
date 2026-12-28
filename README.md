@@ -109,13 +109,13 @@ Configuration parameters (`Param`; the PIDs are `LibXR::PID<float>::Param` with 
 
 ## 4. 配置示例 / Configuration Example
 
-`xrobot instance add QDU-Robomaster/InfantryLauncher` 写入的实例，依赖填写为其他模块实例的 id：`motor_fric_0`、`motor_fric_1`、`motor_trig` 取自 `QDU-Robomaster/RMMotor` 实例，`cmd` 取自 `QDU-Robomaster/CMD` 实例，`referee` 取自 `QDU-Robomaster/Referee` 实例的地址（`'&ref'`），它们须在本实例之前列出。模式事件通常由 `EventBinder` 从遥控器事件绑定到本实例（`InfantryLauncher::LauncherEvent::SET_FRICMODE_READY` 等）。
+`xrobot instance add FHU-RoboMaster/InfantryLauncher` 写入的实例，依赖填写为其他模块实例的 id：`motor_fric_0`、`motor_fric_1`、`motor_trig` 取自 `FHU-RoboMaster/RMMotor` 实例，`cmd` 取自 `QDU-Robomaster/CMD` 实例，`referee` 取自 `QDU-Robomaster/Referee` 实例的地址（`'&ref'`），它们须在本实例之前列出。模式事件通常由 `EventBinder` 从遥控器事件绑定到本实例（`InfantryLauncher::LauncherEvent::SET_FRICMODE_READY` 等）。
 
-An instance written by `xrobot instance add QDU-Robomaster/InfantryLauncher`, with the dependencies set to the ids of other Module instances: `motor_fric_0`, `motor_fric_1` and `motor_trig` come from `QDU-Robomaster/RMMotor` instances, `cmd` from a `QDU-Robomaster/CMD` instance, and `referee` from the address of a `QDU-Robomaster/Referee` instance (`'&ref'`); they are listed before this instance. The mode events are usually bound from the remote controller events to this instance by `EventBinder` (`InfantryLauncher::LauncherEvent::SET_FRICMODE_READY` and others).
+An instance written by `xrobot instance add FHU-RoboMaster/InfantryLauncher`, with the dependencies set to the ids of other Module instances: `motor_fric_0`, `motor_fric_1` and `motor_trig` come from `FHU-RoboMaster/RMMotor` instances, `cmd` from a `QDU-Robomaster/CMD` instance, and `referee` from the address of a `QDU-Robomaster/Referee` instance (`'&ref'`); they are listed before this instance. The mode events are usually bound from the remote controller events to this instance by `EventBinder` (`InfantryLauncher::LauncherEvent::SET_FRICMODE_READY` and others).
 
 ```yaml
 modules:
-  - module: QDU-Robomaster/InfantryLauncher
+  - module: FHU-RoboMaster/InfantryLauncher
     id: launcher
     args:
       - motor_fric_0: motor_fric_front_left
@@ -172,8 +172,8 @@ modules:
 
 依赖：
 
-- `QDU-Robomaster/RMMotor`：摩擦轮与拨弹电机。
-- `QDU-Robomaster/Motor`：电机命令与反馈类型。
+- `FHU-RoboMaster/RMMotor`：摩擦轮与拨弹电机。
+- `FHU-RoboMaster/Motor`：电机命令与反馈类型。
 - `QDU-Robomaster/CMD`：发射命令类型与 CMD 事件。
 - `QDU-Robomaster/Referee`：热量与弹速数据类型，以及 UI 绘制。
 - LibXR。
@@ -182,8 +182,8 @@ modules:
 
 Dependencies:
 
-- `QDU-Robomaster/RMMotor`: friction wheel and trigger motors.
-- `QDU-Robomaster/Motor`: motor command and feedback types.
+- `FHU-RoboMaster/RMMotor`: friction wheel and trigger motors.
+- `FHU-RoboMaster/Motor`: motor command and feedback types.
 - `QDU-Robomaster/CMD`: launcher command type and CMD events.
 - `QDU-Robomaster/Referee`: heat and bullet speed data types, and UI drawing.
 - LibXR.
