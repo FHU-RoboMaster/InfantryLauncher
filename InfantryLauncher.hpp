@@ -261,7 +261,8 @@ class InfantryLauncher
   {
     launcher_cmd_topic_name_ = param.launcher_cmd_topic_name;
     launcher_ref_topic_name_ = param.launcher_ref_topic_name;
-    thread_.Create(this, ThreadFunc, "LauncherThread", param.task_stack_depth, param.thread_priority);
+    thread_.Create(this, ThreadFunc, "LauncherThread", param.task_stack_depth,
+                   param.thread_priority);
 
     if (referee_ != nullptr)
     {
@@ -328,7 +329,8 @@ class InfantryLauncher
    */
   static void ThreadFunc(InfantryLauncher* self)
   {
-    LibXR::Topic::ASyncSubscriber<CMD::LauncherCMD> cmd_sub(self->launcher_cmd_topic_name_);
+    LibXR::Topic::ASyncSubscriber<CMD::LauncherCMD> cmd_sub(
+        self->launcher_cmd_topic_name_);
     LibXR::Topic::ASyncSubscriber<Referee::LauncherPack> launcher_ref(
         self->launcher_ref_topic_name_);
     cmd_sub.StartWaiting();
