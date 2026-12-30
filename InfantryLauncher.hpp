@@ -4,13 +4,13 @@
 /* === MODULE MANIFEST V2 ===
 module_description: 步兵发射机构模块：控制两个摩擦轮和一个拨弹盘，支持单发、三连发和连发，按裁判系统热量限制射频 / Infantry launcher Module controlling two friction wheels and a trigger disc, with single, three-round and continuous fire and a fire rate limited by the referee system heat
 depends:
-- id: QDU-Robomaster/CMD
+- id: FHU-RoboMaster/CMD
   ref: same-or-dev
 - id: FHU-RoboMaster/RMMotor
   ref: same-or-dev
 - id: FHU-RoboMaster/Motor
   ref: same-or-dev
-- id: QDU-Robomaster/Referee
+- id: FHU-RoboMaster/Referee
   ref: same-or-dev
 === END MANIFEST === */
 // clang-format on
